@@ -12,5 +12,6 @@ A. Speech to Text transcript
 1) Speech reception
 2) Transcript 
 
-B. Architecture of smart lock and unlock\n
+B. Architecture of smart lock and unlock
+
 See Repository  https://github.com/babinet52/Conception-serrure-automatique
