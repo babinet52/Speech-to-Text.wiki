@@ -1,4 +1,4 @@
-**Smart lock and unlock scenario**
+# **Smart lock and unlock scenario**
 
 How to access to your workplace:
 
