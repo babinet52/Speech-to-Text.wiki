@@ -1,4 +1,4 @@
-# **Smart lock and unlock scenario**
+##  **Smart lock and unlock scenario**
 
 How to access to your workplace:
 
@@ -7,5 +7,10 @@ How to access to your workplace:
 3) The door is opened by voice recognition.
 
 How to do technically:
+A. Speech to Text transcript
 
-1) 
+1) Speech reception
+2) Transcript 
+
+B. Architecture of smart lock and unlock
+See Repository Conception_serrurerie_automatique
