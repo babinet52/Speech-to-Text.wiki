@@ -13,4 +13,4 @@ A. Speech to Text transcript
 2) Transcript 
 
 B. Architecture of smart lock and unlock
-See Repository Conception_serrurerie_automatique
+See Repository 
